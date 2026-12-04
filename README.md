@@ -88,7 +88,7 @@ Since we are mostly interested in change of U,V and W from chemical equations we
 
 $$
 \begin{aligned}
-\frac{dU}{dT} &= k_1 a W H^2 - k_2 U W H + k_3 b U H - 2k_4 U^2 \\
+\frac{dU}{dT} &= k_1 a W H^2 - k_2 U W H + k_3 a U H - 2k_4 U^2 \\
 \frac{dV}{dT} &= 2k_3 a U H - k_5 b V \\
 \frac{dW}{dT} &= -k_1 a W H^2 - k_2 U W H + \frac{1}{2} k_5 f b V
 \end{aligned}
